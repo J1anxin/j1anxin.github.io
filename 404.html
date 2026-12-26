@@ -1,0 +1,50 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow"><title>页面未找到 · Jianxin</title><base href="/"><script>
+      if (location.protocol === 'file:') document.querySelector('base').href = './';
+      try {
+        const theme = localStorage.getItem('jianxin-blog-theme');
+        if (theme === 'light' || theme === 'dark') document.documentElement.dataset.theme = theme;
+      } catch {}
+    </script><link rel="icon" href="favicon.ico"><style>
+      :root {
+        color-scheme: light dark;
+        --paper: light-dark(#fbfaf7, #17181a);
+        --ink: light-dark(#1d1e1b, #e6e6e3);
+        --muted: light-dark(#686963, #b5b6b4);
+      }
+      :root[data-theme="dark"] { color-scheme: dark; }
+      :root[data-theme="light"] { color-scheme: light; }
+      body {
+        margin: 0;
+        min-height: 100svh;
+        display: grid;
+        place-items: center;
+        background: var(--paper);
+        color: var(--ink);
+        font: 16px/1.75 system-ui, sans-serif;
+      }
+      main {
+        width: min(880px, 88%);
+        padding: 48px 0;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 32px;
+        align-items: center;
+      }
+      .code { font: italic 26px Georgia, serif; color: var(--muted); }
+      h1 { margin: 12px 0; font: 700 clamp(32px, 5vw, 48px)/1.4 "Songti SC", STSong, SimSun, serif; }
+      p { margin: 0; color: var(--muted); }
+      nav { display: flex; align-items: center; flex-wrap: wrap; gap: 24px; margin-top: 28px; }
+      a { color: inherit; text-underline-offset: 5px; }
+      a:first-child { padding: 9px 20px; border-radius: 7px; background: var(--ink); color: var(--paper); text-decoration: none; }
+      a:hover { opacity: .75; }
+      a:focus-visible { outline: 2px solid var(--ink); outline-offset: 5px; }
+      img { width: 100%; height: auto; }
+      [data-theme="dark"] img { filter: invert(1) grayscale(1); }
+      @media (prefers-color-scheme: dark) {
+        :root:not([data-theme="light"]) img { filter: invert(1) grayscale(1); }
+      }
+      @media (max-width: 680px) {
+        main { grid-template-columns: 1fr; max-width: 420px; }
+        img { grid-row: 1; }
+      }
+    </style></head> <body> <main> <div> <span class="code">404</span> <h1>页面未找到</h1> <p>链接可能已失效，或文章已移至其他位置。</p> <nav aria-label="返回博客"> <a href="index.html">返回首页</a> <a href="blog/index.html">浏览全部文章</a> </nav> </div> <img src="assets/covers/orbit.webp" alt="" width="740" height="352"> </main> </body></html>
